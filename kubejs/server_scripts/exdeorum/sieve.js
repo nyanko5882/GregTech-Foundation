@@ -222,4 +222,20 @@ ServerEvents.recipes(event => {
             "result_amount":{"type":"minecraft:binomial","n":1,"p":type[1]*2}
         });
     });
+
+    //sky stone
+    event.custom({
+        "type":"exdeorum:sieve",
+        "ingredient":{"item":"exdeorum:dust"},
+        "mesh":"exdeorum:iron_mesh",
+        "result":"ae2:sky_dust",
+        "result_amount":{"type":"minecraft:binomial","n":4,"p":0.04}
+    });
+    event.custom({
+        "type":"exdeorum:sieve",
+        "ingredient":{"item":"gtf:compressed_dust_1"},
+        "mesh":"exdeorum:iron_mesh",
+        "result":"ae2:sky_dust",
+        "result_amount":{"type":"minecraft:binomial","n":4,"p":0.4}
+    });
 })

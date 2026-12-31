@@ -1,0 +1,17 @@
+StartupEvents.registry("item", event => {
+    event.create("gtf:high_alumina_firebrick")
+    .texture("kubejs:item/alumina_firebrick")
+    event.create("gtf:high_alumina_fireclay")
+    .texture("kubejs:item/alumina_fireclay")
+
+    event.create("gtf:fluix_processor_press")
+    .texture("kubejs:item/fluix_circuit/press")
+    event.create("gtf:printed_fluix_processor")
+    .texture("kubejs:item/fluix_circuit/printed")
+    event.create("gtf:fluix_processor")
+    .texture("kubejs:item/fluix_circuit/processor")
+    event.create("gtf:printed_sky_silicon")
+    .texture("kubejs:item/fluix_circuit/sky_silicon")
+    event.create("gtf:sky_silicon")
+    .texture("kubejs:item/fluix_circuit/sky_silicon_material")
+})
